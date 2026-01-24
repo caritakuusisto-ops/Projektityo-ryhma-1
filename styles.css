@@ -13,7 +13,6 @@ body{
     padding: 0 0;
     line-height: 56px;
 }
-
 .nav-link:hover {
     color: #000;
 }
@@ -124,9 +123,7 @@ body{
 
 .class-item {
     background-color: #f5f3ee;
-    width: 200%;
-    position: relative;
-    left: -50%;
+    width: 100%;
     padding: 22px 30px;
     border-radius: 12px;
     display: flex;
