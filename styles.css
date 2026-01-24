@@ -150,7 +150,7 @@ body{
 }
 
 /* ========== HINNASTO ========== */
-.pricing-section {
+.hinnoittelu-osio {
     padding: 80px 20px;
 }
 
@@ -162,14 +162,14 @@ body{
     gap: 24px;
 }
 
-.pricing-card {
+.hinnoittelu-kortti {
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 14px;
     padding: 32px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.pricing-card h3 {
+.hinnoittelu-kortti h3 {
     font-size: 1.2rem;
     margin-bottom: 10px;
 }
@@ -184,18 +184,18 @@ body{
     color: #aaa;
 }
 
-.pricing-card ul {
+.hinnoittelu-kortti ul {
     list-style: none;
     padding: 0;
     margin: 25px 0;
 }
 
-.pricing-card ul li {
+.hinnoittelu-kortti ul li {
     font-size: 0.9rem;
     margin-bottom: 10px;
 }
 
-.pricing-card button {
+.hinnoittelu-kortti button {
     background-color: #f7c600;
     border: none;
     padding: 10px 28px;
@@ -204,13 +204,8 @@ body{
     cursor: pointer;
 }
 
-.pricing-card.featured {
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    transform: translateY(-6px);
-    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
-}
-
-.pricing-card:hover {
+/* ========== Tää tuli tekoälyltä, pirun siisti ========== */
+.hinnoittelu-kortti:hover {
     transform: translateY(-4px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
