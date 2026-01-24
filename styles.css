@@ -101,9 +101,10 @@ body{
 }
 
 /* ========== TUNTIKUVAUKSET ========== */
-
-.classes-section {
-    padding: 80px 20px;
+.classes-section,
+.pricing-section {
+    background-color: #ffffff;
+    color: #1f242a;
 }
 
 .class-list-wrapper {
@@ -152,7 +153,6 @@ body{
 }
 
 /* ========== HINNASTO ========== */
-
 .pricing-section {
     padding: 80px 20px;
 }

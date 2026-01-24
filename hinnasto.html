@@ -8,12 +8,13 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     
-    <!-- Importti bootstrapin JavaSkript- kirjastolle. Lisäsin deferin, jotta sain tämän Headiin -->
+    <!-- Importti bootstrapin JavaScript- kirjastolle. Lisäsin deferin, jotta sain tämän Headiin -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
 </head>
 
 <body>
 
+<!------------------ HEADER ------------------>
 <header>
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
         <div class="container">
@@ -35,7 +36,7 @@
                         <a class="nav-link" href="hinnasto.html">Hinnasto</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="esittely_salista.html">Esittely salista</a>
+                        <a class="nav-link" href="esittely_salista.html">Esittely</a>
                     </li>
                 </ul>
             </div>
@@ -47,9 +48,15 @@
 
 <main>
     <section class="main-introsection">
-        <h1 class="main-title">TÄSTÄ TULEE HINNASTO-SIVU, TRUST ME BRO!</h1>
+        <h1 class="main-title">HINNASTO</h1>
+        <h2 class="main-subtitle">Valitse sinulle sopiva paketti</h2>
+        <p class="main-description">
+            Joustavat jäsenyydet ilman piilokuluja.
+        </p>
+        <a href="#pricing" class="main-liitybutton">KATSO HINNAT</a>
+    </section>
 
-    <!-- TUNTIKUVAUKSET -->
+    <!------------------ TUNTIKUVAUKSET ------------------>
     <section class="classes-section">
     <h1 class="page-title">Tuntikuvaukset</h1>
 
@@ -101,8 +108,8 @@
 </section>
 
 
-    <!-- HINNASTO -->
-    <section class="pricing-section">
+    <!------------------ HINNASTO ------------------>
+    <section id="pricing" class="pricing-section">
         <h2 class="page-title">Hinnasto</h2>
 
         <div class="pricing-grid">
@@ -145,6 +152,8 @@
 
     </section>
 </main>
+
+  <!------------------ FOOTER ------------------>
 
 <footer>
     <div class="some">
