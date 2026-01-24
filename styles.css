@@ -8,10 +8,9 @@ body{
 /****************** Header *******************/
 .nav-link {
     color: #333;
-    font-weight: 500;
     font-size: 1.15rem;
-    padding: 0 0;
-    line-height: 56px;
+    white-space: nowrap;
+    line-height: 1;
 }
 .nav-link:hover {
     color: #000;
@@ -28,7 +27,8 @@ body{
 
 .navbar {
     height: 56px;
-    padding: 0;
+    min-height: 56px;
+    display:  flex;
     align-items: center;
 }
 
@@ -92,7 +92,7 @@ body{
 
 /****************** Hinnasto.html - tyylittely *******************/
 
-.page-title {
+.Hinnasto_otsikko {
     text-align: center;
     font-size: 2.5rem;
     font-weight: 800;
@@ -100,6 +100,16 @@ body{
 }
 
 /* ========== TUNTIKUVAUKSET ========== */
+.Tuntikuvaukset_otsikko {
+    text-align: center;
+    padding: 30px, 30px, 30px, 30px ;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
 .classes-section,
 .pricing-section {
     background-color: #ffffff;
@@ -174,12 +184,12 @@ body{
     margin-bottom: 10px;
 }
 
-.price {
+.hinta {
     font-size: 2.2rem;
     font-weight: 800;
 }
 
-.price span {
+.hinta span {
     font-size: 0.9rem;
     color: #aaa;
 }
