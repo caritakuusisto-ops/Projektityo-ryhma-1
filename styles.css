@@ -1,11 +1,45 @@
-
-body{                   /*Tekstin fontti*/
+/****************** Tekstin fontti *******************/
+body{                 
     font-family: Verdana, Arial, sans-serif;
     line-height: 1.6;
     letter-spacing: 0.3px;
 }
 
-/* Keskiosan säiliö */
+/****************** Header *******************/
+.nav-link {
+    color: #333;
+    font-weight: 500;
+    font-size: 1.15rem;
+    padding: 0 0;
+    line-height: 56px;
+}
+
+.nav-link:hover {
+    color: #000;
+}
+
+.navbar-brand img {
+    max-height: 40px;
+}
+
+.navbar-toggler {
+    border: none;
+    background: transparent;
+}
+
+.navbar {
+    height: 56px;
+    padding: 0;
+    align-items: center;
+}
+
+.navbar .container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/****************** Keskiosan säiliö ******************/
 .main-introsection {
     display: flex;
     flex-direction: column; /* Tekstit allekkain */
@@ -56,6 +90,138 @@ body{                   /*Tekstin fontti*/
     background-color: #e60000;
     transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
 }
+
+/****************** Hinnasto.html - tyylittely *******************/
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+/* ========== TUNTIKUVAUKSET ========== */
+
+.classes-section {
+    padding: 80px 20px;
+}
+
+.class-list-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.class-list {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.class-item {
+    background-color: #f5f3ee;
+    width: 200%;
+    position: relative;
+    left: -50%;
+    padding: 22px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.class-item h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #1f242a;
+    background-color: #f5f3ee;
+}
+
+.class-item p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.duration {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* ========== HINNASTO ========== */
+
+.pricing-section {
+    padding: 80px 20px;
+}
+
+.pricing-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.pricing-card {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 32px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.price span {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.pricing-card ul li {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.pricing-card button {
+    background-color: #f7c600;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pricing-card.featured {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+.pricing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
 
 footer{                 /*Footerin tyylitys*/
     display: flex;
