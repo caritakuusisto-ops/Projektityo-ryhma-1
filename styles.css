@@ -1,8 +1,388 @@
 
-body{                   /*Tekstin fontti*/
+/****************** Tekstin fontti *******************/
+body{                 
     font-family: Verdana, Arial, sans-serif;
     line-height: 1.6;
     letter-spacing: 0.3px;
+}
+
+/****************** Header *******************/
+.nav-link {
+    color: #333;
+    font-weight: 500;
+    font-size: 1.15rem;
+    padding: 0 0;
+    line-height: 56px;
+}
+
+.nav-link:hover {
+    color: #000;
+}
+
+.navbar-brand img {
+    max-height: 40px;
+}
+
+.navbar-toggler {
+    border: none;
+    background: transparent;
+}
+
+.navbar {
+    height: 56px;
+    padding: 0;
+    align-items: center;
+}
+
+.navbar .container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/****************** Keskiosan säiliö ******************/
+.main-introsection {
+    display: flex;
+    flex-direction: column; /* Tekstit allekkain */
+    align-items: center;    /* Keskittää vaakasuunnassa */
+    justify-content: center; /* Keskittää pystysuunnassa */
+    min-height: 500px;      /* Määrittää osion korkeuden */
+    background-color: #1f242a; /* Sama tumma kuin footerissa? */
+    color: white;
+    padding: 60px 20px;
+}
+
+/* Otsikoiden koot */
+.main-title {
+    font-size: 4rem;        /* Todella iso ja näyttävä */
+    font-weight: 900;
+    margin: 0;
+    text-transform: uppercase; /* Kaikki kirjaimet isoiksi */
+}
+
+.main-subtitle {
+    font-size: 2rem;
+    color: #ff4d4d;         /* Esimerkiksi jokin tehosteväri */
+    margin-bottom: 20px;
+}
+
+.main-description {
+    font-size: 1.2rem;
+    max-width: 500px;
+    text-align: center;
+    opacity: 0.9;           /* Hieman pehmeämpi valkoinen */
+}
+
+.main-liitybutton {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ff4d4d; /* Huomioväri (esim. punainen) */
+    color: white;
+    text-decoration: none;     /* Poistaa linkin alleviivauksen */
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 5px;        /* Pyöristetyt kulmat */
+    margin-top: 30px;          /* Väliä yläpuolella olevaan tekstiin */
+    transition: background-color 0.3s ease; /* Pehmeä efekti, kun hiiri menee päälle */
+}
+
+/* Mitä tapahtuu, kun hiiri viedään napin päälle */
+.main-liitybutton:hover {
+    background-color: #e60000;
+    transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
+}
+
+/****************** Hinnasto.html - tyylittely *******************/
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+/* ========== TUNTIKUVAUKSET ========== */
+.classes-section,
+.pricing-section {
+    background-color: #ffffff;
+    color: #1f242a;
+}
+
+.class-list-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.class-list {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.class-item {
+    background-color: #f5f3ee;
+    width: 200%;
+    position: relative;
+    left: -50%;
+    padding: 22px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.class-item h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #1f242a;
+    background-color: #f5f3ee;
+}
+
+.class-item p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.duration {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* ========== HINNASTO ========== */
+.pricing-section {
+    padding: 80px 20px;
+}
+
+.pricing-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.pricing-card {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 32px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.price span {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.pricing-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.pricing-card ul li {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.pricing-card button {
+    background-color: #f7c600;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pricing-card.featured {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+.pricing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+footer{                 /*Footerin tyylitys*/
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 80px;
+    gap: 80px;
+    text-align: left;
+    background-color: #1f242a;
+    color: #f1f1f1;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-top: 1px solid #3a4046;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+}
+
+.footer-column h3{          /*Otsikoiden tyylitys*/
+   margin: 0 0 10px 0;
+   font-size: 1.35rem;
+   font-weight: 600;
+   margin-bottom: 16px;
+   letter-spacing: 0.5px;
+}
+
+.footer-column a{           /*Linkkien teksi valkoiseksi, alleviivaukset pois*/
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-column ul{          /*Linkkien pallukat pois*/
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    line-height: 1.8em;
+}
+
+.some{                      /*Somelogojen muokkaus*/
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.some .bi{                   /*Somelogot valkoisiksi*/
+    color: white;
+    font-size: 2em;
+}
+
+@media (max-width: 768px){      /*Mobiiliversion tyylitys*/
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .footer-column, .some {
+        width: 100%;
+    }
+
+    .footer-column{
+        margin-right: 0;
+    }
+
+    .some{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+      .navbar-collapse {
+      position: fixed;
+      top: 56px; /* navbarin korkeus */
+      left: 0;
+      width: 100%;
+      height: calc(100vh - 56px);
+      background-color: #1f242a;
+      padding-top: 40px;
+      z-index: 999;
+  }
+
+  .navbar-nav {
+      align-items: center;
+      gap: 24px;
+  }
+
+  .nav-link {
+      color: white;
+      font-size: 1.4rem;
+      font-weight: 700;
+  }
+
+  .nav-link:hover {
+      color: #ff4d4d;
+  }
+}body{                   /*Tekstin fontti*/
+    font-family: Verdana, Arial, sans-serif;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+}
+
+/* Keskiosan säiliö */
+.main-introsection {
+    display: flex;
+    flex-direction: column; /* Tekstit allekkain */
+    align-items: center;    /* Keskittää vaakasuunnassa */
+    justify-content: center; /* Keskittää pystysuunnassa */
+    min-height: 500px;      /* Määrittää osion korkeuden */
+    background-color: #1f242a; /* Sama tumma kuin footerissa? */
+    color: white;
+    padding: 60px 20px;
+}
+
+/* Otsikoiden koot */
+.main-title {
+    font-size: 4rem;        /* Todella iso ja näyttävä */
+    font-weight: 900;
+    margin: 0;
+    text-transform: uppercase; /* Kaikki kirjaimet isoiksi */
+}
+
+.main-subtitle {
+    font-size: 2rem;
+    color: #ff4d4d;         /* Esimerkiksi jokin tehosteväri */
+    margin-bottom: 20px;
+}
+
+.main-description {
+    font-size: 1.2rem;
+    max-width: 500px;
+    text-align: center;
+    opacity: 0.9;           /* Hieman pehmeämpi valkoinen */
+}
+
+.main-liitybutton {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ff4d4d; /* Huomioväri (esim. punainen) */
+    color: white;
+    text-decoration: none;     /* Poistaa linkin alleviivauksen */
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 5px;        /* Pyöristetyt kulmat */
+    margin-top: 30px;          /* Väliä yläpuolella olevaan tekstiin */
+    transition: background-color 0.3s ease; /* Pehmeä efekti, kun hiiri menee päälle */
+}
+
+/* Mitä tapahtuu, kun hiiri viedään napin päälle */
+.main-liitybutton:hover {
+    background-color: #e60000;
+    transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
 }
 
 footer{                 /*Footerin tyylitys*/
