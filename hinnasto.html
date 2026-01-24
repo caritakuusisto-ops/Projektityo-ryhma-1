@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuntosali</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Importti bootstrapin JavaScript- kirjastolle. Lisäsin deferin, jotta sain tämän Headiin -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+
+<body>
+
+<!------------------ HEADER ------------------>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo.png" alt="Kuntosali logo" height="40">
+            </a>
+ 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"> </span> </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Koti</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tuntikuvaukset.html">Tuntikuvaukset</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hinnasto.html">Hinnasto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="esittely_salista.html">Esittely</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+    
+
+<main>
+    <section class="main-introsection">
+        <h1 class="main-title">HINNASTO</h1>
+        <h2 class="main-subtitle">Valitse sinulle sopiva paketti</h2>
+        <p class="main-description">
+            Joustavat jäsenyydet ilman piilokuluja.
+        </p>
+        <a href="#pricing" class="main-liitybutton">KATSO HINNAT</a>
+    </section>
+
+    <!------------------ TUNTIKUVAUKSET ------------------>
+    <section class="classes-section">
+    <h1 class="page-title">Tuntikuvaukset</h1>
+
+    <div class="class-list-wrapper">
+        <div class="class-list">
+
+            <div class="class-item">
+                <div>
+                    <h3>Spinning</h3>
+                    <p>Ma, Ke, Pe 18:00</p>
+                </div>
+                <span class="duration">45 min</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Jooga</h3>
+                    <p>Ti 17:00</p>
+                </div>
+                <span class="duration">60 min</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>HIIT</h3>
+                    <p>Ma, Ke, Pe 19:00</p>
+                </div>
+                <span class="duration">45 min</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Bodypump</h3>
+                    <p>Ti, To, La 18:00</p>
+                </div>
+                <span class="duration">60 min</span>
+            </div>
+
+            <div class="class-item">
+                <div>
+                    <h3>Pilates</h3>
+                    <p>Ke, Pe 17:30</p>
+                </div>
+                <span class="duration">60 min</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!------------------ HINNASTO ------------------>
+    <section id="pricing" class="pricing-section">
+        <h2 class="page-title">Hinnasto</h2>
+
+        <div class="pricing-grid">
+
+            <div class="pricing-card">
+                <h3>Perus</h3>
+                <p class="price">29€ <span>/kk</span></p>
+                <ul>
+                    <li>✔ Kuntosali 24/7</li>
+                    <li>✔ Pukuhuoneet</li>
+                </ul>
+                <button>Valitse</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <h3>Premium</h3>
+                <p class="price">49€ <span>/kk</span></p>
+                <ul>
+                    <li>✔ Kaikki Perus edut</li>
+                    <li>✔ Ryhmäliikuntatunnit</li>
+                    <li>✔ Sauna</li>
+                </ul>
+                <button>Valitse</button>
+            </div>
+
+            <div class="pricing-card">
+                <h3>VIP</h3>
+                <p class="price">79€ <span>/kk</span></p>
+                <ul>
+                    <li>✔ Kaikki Premium edut</li>
+                    <li>✔ PT valmennus (4h/kk)</li>
+                    <li>✔ Hieronta (2x/kk)</li>
+                </ul>
+                <button>Valitse</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    </section>
+</main>
+
+  <!------------------ FOOTER ------------------>
+
+<footer>
+    <div class="some">
+        <a href="#" aria-label="Siirry Instagram-sivulle">
+        <i class="bi bi-instagram" aria-hidden="true"></i></a>
+
+        <a href="#" aria-label="Siirry Tiktok-sivulle">
+        <i class="bi bi-tiktok" aria-hidden="true"></i></a>
+
+         <a href="#" aria-label="Siirry Facebook-sivulle">
+        <i class="bi bi-facebook" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="footer-column">
+        <h3>Linkit</h3>
+        <ul>
+            <li><a href="#">Esittely</a></li>
+            <li><a href="#">Ryhmäliikunta</a></li>
+            <li><a href="#">Kuntosali</a></li>
+            <li><a href="#">Personal trainer</a></li>
+            <li><a href="#">Hinnasto</a></li>   
+        </ul>
+    </div>
+
+    <div class="footer-column">
+        <h3>Aukioloajat</h3>
+        <ul>
+            <li>Vastaanotto auki:</li>
+            <li>Maanantaista perjantaihin 8.00-20.00</li>
+            <li>Lauantai 10.00-16.00</li>
+            <li>Sunnuntai suljettu</li>
+            <li>Avainkortilla joka päivä 5.00-23.00</li>
+        </ul>
+    </div>
+
+    <div class="footer-column">
+        <h3>Yhteystiedot</h3>
+        <address>
+            Kuntosali <br>
+            Aleksanterinkatu 15 <br>
+            00100 Helsinki <br>
+            Puh. 040 123 4567 <br>
+            info@kuntosali.fi
+        </address>
+    </div>
+  
+</footer>
+
+
+</body>
+</html>
