@@ -1,0 +1,85 @@
+
+body{                   /*Tekstin fontti*/
+    font-family: Verdana, Arial, sans-serif;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+}
+
+footer{                 /*Footerin tyylitys*/
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 80px;
+    gap: 80px;
+    text-align: left;
+    background-color: #1f242a;
+    color: #f1f1f1;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-top: 1px solid #3a4046;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+}
+
+.footer-column h3{          /*Otsikoiden tyylitys*/
+   margin: 0 0 10px 0;
+   font-size: 1.35rem;
+   font-weight: 600;
+   margin-bottom: 16px;
+   letter-spacing: 0.5px;
+}
+
+.footer-column a{           /*Linkkien teksi valkoiseksi, alleviivaukset pois*/
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-column ul{          /*Linkkien pallukat pois*/
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    line-height: 1.8em;
+}
+
+.some{                      /*Somelogojen muokkaus*/
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.some .bi{                   /*Somelogot valkoisiksi*/
+    color: white;
+    font-size: 2em;
+}
+
+@media (max-width: 768px){      /*Mobiiliversion tyylitys*/
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .footer-column, .some {
+        width: 100%;
+    }
+
+    .footer-column{
+        margin-right: 0;
+    }
+
+    .some{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0 auto;
+    }
+}
