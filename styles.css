@@ -5,6 +5,58 @@ body{                   /*Tekstin fontti*/
     letter-spacing: 0.3px;
 }
 
+/* Keskiosan säiliö */
+.main-introsection {
+    display: flex;
+    flex-direction: column; /* Tekstit allekkain */
+    align-items: center;    /* Keskittää vaakasuunnassa */
+    justify-content: center; /* Keskittää pystysuunnassa */
+    min-height: 500px;      /* Määrittää osion korkeuden */
+    background-color: #1f242a; /* Sama tumma kuin footerissa? */
+    color: white;
+    padding: 60px 20px;
+}
+
+/* Otsikoiden koot */
+.main-title {
+    font-size: 4rem;        /* Todella iso ja näyttävä */
+    font-weight: 900;
+    margin: 0;
+    text-transform: uppercase; /* Kaikki kirjaimet isoiksi */
+}
+
+.main-subtitle {
+    font-size: 2rem;
+    color: #ff4d4d;         /* Esimerkiksi jokin tehosteväri */
+    margin-bottom: 20px;
+}
+
+.main-description {
+    font-size: 1.2rem;
+    max-width: 500px;
+    text-align: center;
+    opacity: 0.9;           /* Hieman pehmeämpi valkoinen */
+}
+
+.main-liitybutton {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ff4d4d; /* Huomioväri (esim. punainen) */
+    color: white;
+    text-decoration: none;     /* Poistaa linkin alleviivauksen */
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 5px;        /* Pyöristetyt kulmat */
+    margin-top: 30px;          /* Väliä yläpuolella olevaan tekstiin */
+    transition: background-color 0.3s ease; /* Pehmeä efekti, kun hiiri menee päälle */
+}
+
+/* Mitä tapahtuu, kun hiiri viedään napin päälle */
+.main-liitybutton:hover {
+    background-color: #e60000;
+    transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
+}
+
 footer{                 /*Footerin tyylitys*/
     display: flex;
     justify-content: center;
