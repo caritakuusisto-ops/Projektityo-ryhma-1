@@ -52,15 +52,15 @@ body{
 
 /* Otsikoiden koot */
 .main-title {
-    font-size: 4rem;        /* Todella iso ja näyttävä */
+    font-size: 4rem;        
     font-weight: 900;
     margin: 0;
-    text-transform: uppercase; /* Kaikki kirjaimet isoiksi */
+    text-transform: uppercase; 
 }
 
 .main-subtitle {
     font-size: 2rem;
-    color: #ff4d4d;         /* Esimerkiksi jokin tehosteväri */
+    color: #ff4d4d;         
     margin-bottom: 20px;
 }
 
@@ -68,26 +68,26 @@ body{
     font-size: 1.2rem;
     max-width: 500px;
     text-align: center;
-    opacity: 0.9;           /* Hieman pehmeämpi valkoinen */
+    opacity: 0.9;        
 }
 
 .main-liitybutton {
     display: inline-block;
     padding: 15px 30px;
-    background-color: #ff4d4d; /* Huomioväri (esim. punainen) */
+    background-color: #ff4d4d; 
     color: white;
-    text-decoration: none;     /* Poistaa linkin alleviivauksen */
+    text-decoration: none;    
     font-weight: bold;
     font-size: 1.1rem;
-    border-radius: 5px;        /* Pyöristetyt kulmat */
-    margin-top: 30px;          /* Väliä yläpuolella olevaan tekstiin */
-    transition: background-color 0.3s ease; /* Pehmeä efekti, kun hiiri menee päälle */
+    border-radius: 5px;        
+    margin-top: 30px;        
+    transition: background-color 0.3s ease; 
 }
 
 /* Mitä tapahtuu, kun hiiri viedään napin päälle */
 .main-liitybutton:hover {
     background-color: #e60000;
-    transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
+    transform: scale(1.05);    
 }
 
 /****************** Hinnasto.html - tyylittely *******************/
@@ -211,8 +211,68 @@ body{
 }
 
 
+/* Esittely sivun tyylittelyt */
 
+.esittely_kuva {
+    width: auto;       
+    height: 24rem;      
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
 
+.esittely-osio {
+    padding: 80px 20px;
+}
+
+.esittely-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.esittely-kortti {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 32px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.esittely-kortti button {
+    background-color: #f7c600;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tarina-section {
+    padding: 60px 20px;
+    background-color: #1f242a; /* Kevyt harmaa tausta erottamaan osion muista */
+    display: flex;
+    justify-content: center;
+}
+
+.tarina-content {
+    max-width: 800px; /* Estää tekstin leviämisen liian pitkille riveille */
+    text-align: center;
+}
+
+.tarina-content h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    color: #f1f1f1;;
+}
+
+.tarina-content p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #f1f1f1;
+    margin-bottom: 15px;
+}
 
 
 footer{                 /*Footerin tyylitys*/
