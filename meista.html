@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuntosali</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Importti bootstrapin JavaSkript- kirjastolle. Lisäsin deferin, jotta sain tämän Headiin -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Importti bootstrapin JavaSkript- kirjastolle. Lisäsin deferin, jotta sain tämän Headiin -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo.png" alt="Kuntosali logo" height="40">
+            </a>
+ 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" > <span class="navbar-toggler-icon"> </span> </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Koti</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tuntikuvaukset_ja_hinnasto.html">Tuntikuvaukset & hinnasto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="esittely_salista.html">Esittely</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+    
+<!------------------ tarina------------------>
+<section class="tarina-section">
+    <div class="tarina-content">
+        <h2>Meidän tarinamme</h2>
+        <p>
+            Kun saimme porttikiellon muilel saleille saimme halun luoda paikan, jossa jokainen tuntee itsensä mitättömäksi 
+            kuntotasosta riippumatta. Olemme toimineet Helsingin laitamilla jo kymmenen päivän ajan, 
+            tarjoten parhaat puitteet ja yhteisön tuen.
+        </p>
+        <p>
+            Meille treenaaminen on lupa syödä enemmän kakkua, nauraa kovempaa ja elää täysillä.
+            Tervetuloa mukaan matkalle kohti leveämpää selkää ja onnellisempaa elämää!
+        </p>
+    </div>
+</section>
+
+<!------------------ MAIN ------------------>
+<main>
+    <section id="esittely" class="main-esittely">
+        <h2 class="page-title">Esittely</h2>
+        <div class="esittely-grid">
+
+            <div class="esittely-kortti">
+                <h3>Brutus Mononen</h3>
+                <img src="brutus_mononen.png" alt="Treenaaja 1" class="esittely_kuva">
+                <p class="price">Voima</p>
+                <ul>
+                    <li>✔ Lankkupenkki 400kg</li>
+                    <li>✔ Vahva & Tyhmä</li>
+                    <li>✔ Lempikappale:
+                        Martti Vainaa - Pelimies</li>
+                </ul>
+                <button>Varaa Treeni</button>
+            </div>
+
+            <div class="esittely-kortti">
+                <h3>Assi Tymäkkä</h3>
+                <img src="assi_tymakka.jpg" alt="Treenaaja 2" class="esittely_kuva">
+                <p class="price">Crossfit</p>
+                <ul>
+                    <li>✔ Murphy 40 min</li>
+                    <li>✔ Karkelokisat voitto</li>
+                    <li>✔ Lempikappale:
+                        Alice Cooper - Poison</li>
+                </ul>
+                <button>Varaa Treeni</button>
+            </div>
+
+            <div class="esittely-kortti">
+                <h3>Pilvi Zhao</h3>
+                <img src="pilvi_zhao.jpg" alt="Treenaaja 3" class="esittely_kuva">
+                <p class="price">Zumba</p>
+                <ul>
+                    <li>✔ Core flexattu</li>
+                    <li>✔ Zumba VHS 2007</li>
+                    <li>✔ Lempikappale:
+                        Lady Gaga - Poker Face</li>
+                </ul>
+                <button>Varaa Treeni</button>
+
+            </div>
+        </div>
+        <div class="esittely-grid">
+
+            <div class="esittely-kortti">
+                <h3>Vladimir Korput</h3>
+                <img src="vladimir_korput.jpg" alt="Treenaaja 4" class="esittely_kuva">
+                <p class="price">Painonnosto</p>
+                <ul>
+                    <li>✔ Tempaus 240kg</li>
+                    <li>✔ Hartolan vahvin 1999</li>
+                    <li>✔ Lempikappale:
+                        Valvomo - Mikä kesä</li>
+                </ul>
+                <button>Varaa Treeni</button>
+            </div>
+
+            <div class="esittely-kortti">
+                <h3>Mikko West</h3>
+                <img src="hessu_hopo.jpg" alt="Treenaaja 5" class="esittely_kuva">
+                <p class="price">Jooga</p>
+                <ul>
+                    <li>✔ Hot Jooga</li>
+                    <li>✔ Sisäinen rauha</li>
+                    <li>✔ Lempikappale:
+                        Kari Tapio - Paalupaikka</li>
+                </ul>
+                <button>Varaa Treeni</button>
+            </div>
+
+            <div class="esittely-kortti">
+                <h3>Kati Nippeli</h3>
+                <img src="kati_nippeli.jpg" alt="Treenaaja 6" class="esittely_kuva">
+                <p class="price">Spinning</p>
+                <ul>
+                    <li>✔ Isoin vaihde</li>
+                    <li>✔ Pirkan pyöräily</li>
+                    <li>✔ Lempikappale:
+                        Johanna Kurkela - Polkupyörä</li>
+                </ul>
+                <button>Varaa Treeni</button>
+            </div>
+        </div>
+        </div>
+    </section>
+</main>
+
+ <!------------------ FOOTER ------------------>
+
+<footer>
+    <div class="some">
+        <a href="#" aria-label="Siirry Instagram-sivulle">
+        <i class="bi bi-instagram" aria-hidden="true"></i></a>
+
+        <a href="#" aria-label="Siirry Tiktok-sivulle">
+        <i class="bi bi-tiktok" aria-hidden="true"></i></a>
+
+         <a href="#" aria-label="Siirry Facebook-sivulle">
+        <i class="bi bi-facebook" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="footer-column">
+        <h3>Linkit</h3>
+        <ul>
+            <li><a href="#">Esittely</a></li>
+            <li><a href="#">Ryhmäliikunta</a></li>
+            <li><a href="#">Kuntosali</a></li>
+            <li><a href="#">Personal trainer</a></li>
+            <li><a href="#">Hinnasto</a></li>   
+        </ul>
+    </div>
+
+    <div class="footer-column">
+        <h3>Aukioloajat</h3>
+        <ul>
+            <li>Vastaanotto auki:</li>
+            <li>Maanantaista perjantaihin 8.00-20.00</li>
+            <li>Lauantai 10.00-16.00</li>
+            <li>Sunnuntai suljettu</li>
+            <li>Avainkortilla joka päivä 5.00-23.00</li>
+        </ul>
+    </div>
+
+    <div class="footer-column">
+        <h3>Yhteystiedot</h3>
+        <address>
+            Kuntosali <br>
+            Aleksanterinkatu 15 <br>
+            00100 Helsinki <br>
+            Puh. 040 123 4567 <br>
+            info@kuntosali.fi
+        </address>
+    </div>
+  
+</footer>
+
+</body>
+</html>
