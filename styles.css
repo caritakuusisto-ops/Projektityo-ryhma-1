@@ -8,12 +8,10 @@ body{
 /****************** Header *******************/
 .nav-link {
     color: #333;
-    font-weight: 500;
     font-size: 1.15rem;
-    padding: 0 0;
-    line-height: 56px;
+    white-space: nowrap;
+    line-height: 1;
 }
-
 .nav-link:hover {
     color: #000;
 }
@@ -29,7 +27,8 @@ body{
 
 .navbar {
     height: 56px;
-    padding: 0;
+    min-height: 56px;
+    display:  flex;
     align-items: center;
 }
 
@@ -53,15 +52,17 @@ body{
 
 /* Otsikoiden koot */
 .main-title {
-    font-size: 4rem;        /* Todella iso ja näyttävä */
+    font-size: 4rem;        
     font-weight: 900;
+    justify-content: center;
+    text-align: center;      /* Keskittää tekstirivit (otsikot, p-tagit) */
     margin: 0;
-    text-transform: uppercase; /* Kaikki kirjaimet isoiksi */
+    text-transform: uppercase; 
 }
 
 .main-subtitle {
     font-size: 2rem;
-    color: #ff4d4d;         /* Esimerkiksi jokin tehosteväri */
+    color: #ff4d4d;         
     margin-bottom: 20px;
 }
 
@@ -69,31 +70,31 @@ body{
     font-size: 1.2rem;
     max-width: 500px;
     text-align: center;
-    opacity: 0.9;           /* Hieman pehmeämpi valkoinen */
+    opacity: 0.9;        
 }
 
 .main-liitybutton {
     display: inline-block;
     padding: 15px 30px;
-    background-color: #ff4d4d; /* Huomioväri (esim. punainen) */
+    background-color: #ff4d4d; 
     color: white;
-    text-decoration: none;     /* Poistaa linkin alleviivauksen */
+    text-decoration: none;    
     font-weight: bold;
     font-size: 1.1rem;
-    border-radius: 5px;        /* Pyöristetyt kulmat */
-    margin-top: 30px;          /* Väliä yläpuolella olevaan tekstiin */
-    transition: background-color 0.3s ease; /* Pehmeä efekti, kun hiiri menee päälle */
+    border-radius: 5px;        
+    margin-top: 30px;        
+    transition: background-color 0.3s ease; 
 }
 
 /* Mitä tapahtuu, kun hiiri viedään napin päälle */
 .main-liitybutton:hover {
     background-color: #e60000;
-    transform: scale(1.05);    /* Nappi kasvaa aavistuksen */
+    transform: scale(1.05);    
 }
 
 /****************** Hinnasto.html - tyylittely *******************/
 
-.page-title {
+.Hinnasto_otsikko {
     text-align: center;
     font-size: 2.5rem;
     font-weight: 800;
@@ -101,6 +102,16 @@ body{
 }
 
 /* ========== TUNTIKUVAUKSET ========== */
+.Tuntikuvaukset_otsikko {
+    text-align: center;
+    padding: 30px, 30px, 30px, 30px ;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
 .classes-section,
 .pricing-section {
     background-color: #ffffff;
@@ -124,9 +135,7 @@ body{
 
 .class-item {
     background-color: #f5f3ee;
-    width: 200%;
-    position: relative;
-    left: -50%;
+    width: 100%;
     padding: 22px 30px;
     border-radius: 12px;
     display: flex;
@@ -153,7 +162,7 @@ body{
 }
 
 /* ========== HINNASTO ========== */
-.pricing-section {
+.hinnoittelu-osio {
     padding: 80px 20px;
 }
 
@@ -165,40 +174,40 @@ body{
     gap: 24px;
 }
 
-.pricing-card {
+.hinnoittelu-kortti {
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 14px;
     padding: 32px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.pricing-card h3 {
+.hinnoittelu-kortti h3 {
     font-size: 1.2rem;
     margin-bottom: 10px;
 }
 
-.price {
+.hinta {
     font-size: 2.2rem;
     font-weight: 800;
 }
 
-.price span {
+.hinta span {
     font-size: 0.9rem;
     color: #aaa;
 }
 
-.pricing-card ul {
+.hinnoittelu-kortti ul {
     list-style: none;
     padding: 0;
     margin: 25px 0;
 }
 
-.pricing-card ul li {
+.hinnoittelu-kortti ul li {
     font-size: 0.9rem;
     margin-bottom: 10px;
 }
 
-.pricing-card button {
+.hinnoittelu-kortti button {
     background-color: #f7c600;
     border: none;
     padding: 10px 28px;
@@ -207,20 +216,75 @@ body{
     cursor: pointer;
 }
 
-.pricing-card.featured {
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    transform: translateY(-6px);
-    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
-}
-
-.pricing-card:hover {
+/* ========== Tää tuli tekoälyltä, pirun siisti ========== */
+.hinnoittelu-kortti:hover {
     transform: translateY(-4px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
 
+/* Esittely sivun tyylittelyt */
 
+.esittely_kuva {
+    width: auto;       
+    height: 24rem;      
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
 
+.esittely-osio {
+    padding: 80px 20px;
+}
+
+.esittely-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.esittely-kortti {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 32px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.esittely-kortti button {
+    background-color: #f7c600;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tarina-section {
+    padding: 60px 20px;
+    background-color: #1f242a; /* Kevyt harmaa tausta erottamaan osion muista */
+    display: flex;
+    justify-content: center;
+}
+
+.tarina-content {
+    max-width: 800px; /* Estää tekstin leviämisen liian pitkille riveille */
+    text-align: center;
+}
+
+.tarina-content h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    color: #f1f1f1;;
+}
+
+.tarina-content p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #f1f1f1;
+    margin-bottom: 15px;
+}
 
 
 footer{                 /*Footerin tyylitys*/
