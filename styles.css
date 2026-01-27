@@ -54,6 +54,8 @@ body{
 .main-title {
     font-size: 4rem;        
     font-weight: 900;
+    justify-content: center;
+    text-align: center;      /* Keskittää tekstirivit (otsikot, p-tagit) */
     margin: 0;
     text-transform: uppercase; 
 }
